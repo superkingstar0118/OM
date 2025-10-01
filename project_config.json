@@ -1,0 +1,20 @@
+{
+  "client_name": "Eric Wrights",
+  "site_name": "Bristol Myers Squibb, Moreton",
+  "project_description": "Building 6 Walk in Cold Room Installation",
+  "document_number": "I10156",
+  "version": "1.0",
+  "date": "11.07.2025",
+  "initiated_by": "Gareth Smith",
+  "approved_by": "Marc Rigby",
+  "company_name": "Emtec Climate Solutions Ltd",
+  "logo_path": "logo.png",
+  "header_line1": "BMS Moreton Walk In Coldroom",
+  "header_line2": "Operation and Maintenance Manual",
+  "header_line3": "Emtec Climate Solutions Ltd",
+  "introduction_text": "This manual has been created to provide comprehensive guidance on the operation and maintenance of the Walk in Cold Room and associated refrigeration equipment within these premises.",
+  "introduction_subsections": {
+    "Purpose of Manual": "This document provides comprehensive operation and maintenance procedures.",
+    "Contents of Manual": "This manual includes technical data, manufacturer literature, and maintenance procedures."
+  }
+}
